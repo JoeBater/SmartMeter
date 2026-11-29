@@ -1,1 +1,9 @@
 .venv/*
+
+# data and image files
+*.csv
+*.xlsx
+*.jpg
+*.jpeg
+*.epw
+*.xlsb
